@@ -2,7 +2,7 @@
 title: "Compatibility"
 description: "Operating System Compatibilty"
 lead: ""
-date: 2026-09-12
+date: 2026-12-12
 draft: false
 images: []
 menu:
@@ -55,6 +55,8 @@ If you do encounter compatibilty issues not noted here, or indeed know of MMEX w
 - SUSE Tumbleweed - Supported
 - Ubuntu 20.04 Focal - Supported
 - Ubuntu 22.04 Jammy - Supported
+- Ubuntu 24.04 Noble - Supported
+- Ubuntu 26.04 Resolute - Supported
 - Linux Flatpak - Supported
 
 ### Android
